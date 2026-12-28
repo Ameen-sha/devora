@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEVORA GUARD — Security, in control.</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="shell">
+<header class="top">
+ <div class="brand"><div class="brandmark">D</div><div>DEVORA<small>GUARD</small></div></div>
+ <nav class="nav"><a href="#" onclick="show('home')">Platform</a><a href="#features" onclick="show('home')">Solutions</a><a href="#features" onclick="show('home')">Resources</a><a href="#pricing" onclick="show('home')">Pricing</a></nav>
+ <div class="actions"><button class="btn ghost theme" onclick="toggleTheme()" aria-label="Toggle theme">◐</button><button class="btn ghost" onclick="show('login')">Log in</button><button class="btn primary" onclick="show('signup')">Get started ↗</button></div>
+</header>
+<main id="home" class="view active">
+ <section class="hero">
+  <div><div class="eyebrow"><i class="dot"></i> Unified cyber defence platform</div>
+   <h1>See threats sooner.<br><span>Stay one step ahead.</span></h1>
+   <p class="lead">A clearer view of your security posture. Monitor infrastructure, investigate suspicious activity, and manage protection from one intelligent workspace.</p>
+   <div class="hero-cta"><button class="btn primary" onclick="show('signup')">Start protecting your business ↗</button><button class="btn" onclick="show('dashboard')">Explore dashboard</button></div>
+   <div class="proof"><span>Centralized visibility</span><span>Real-time monitoring</span><span>Built for teams</span></div>
+  </div>
+  <div class="visual">
+   <div class="visual-top"><b>DEVORA / SECURITY OVERVIEW</b><span class="live">● SYSTEM OPERATIONAL</span></div>
+   <div class="metric-grid"><div class="metric"><label>Security score</label><strong>96<span style="font-size:12px;color:#8fa6c4">/100</span></strong><em>↑ 4.8% this month</em></div><div class="metric"><label>Threats blocked</label><strong>2,481</strong><em>↑ 12.4% this week</em></div><div class="metric"><label>Protected assets</label><strong>128</strong><em>All systems online</em></div></div>
+   <div class="chart"><div class="chart-head"><b>Threat activity</b><span>Last 24 hours　⌄</span></div><div class="bars"><i style="height:28%"></i><i style="height:44%"></i><i style="height:35%"></i><i style="height:63%"></i><i style="height:48%"></i><i style="height:80%"></i><i style="height:58%"></i><i style="height:92%"></i><i style="height:64%"></i><i style="height:74%"></i><i style="height:48%"></i><i style="height:68%"></i><i style="height:38%"></i><i style="height:55%"></i></div></div>
+   <div class="threat"><span>●　Suspicious login attempt detected</span><span class="pill">Mitigated</span></div>
+  </div>
+ </section>
+ <section class="section" id="features"><div class="section-head"><div class="eyebrow" style="justify-content:center">One platform. Clear visibility.</div><h2>Security operations, simplified.</h2><p>Bring your security signals, workflows and response tools into one consistent experience.</p></div>
+ <div class="features"><article class="feature"><div class="ico">◈</div><h3>Threat intelligence</h3><p>Understand suspicious behaviour with prioritized alerts and clear investigation context.</p></article><article class="feature"><div class="ico">⌁</div><h3>Infrastructure protection</h3><p>Keep an eye on networks, endpoints and connected assets from a unified workspace.</p></article><article class="feature"><div class="ico">▤</div><h3>Reports & analytics</h3><p>Turn security activity into useful insights for operators, leaders and auditors.</p></article></div></section>
+ <section class="section" id="pricing"><div class="section-head"><div class="eyebrow" style="justify-content:center">Designed to scale</div><h2>One clear view of your security.</h2><p>Explore the platform and choose a plan when your requirements are defined.</p><button class="btn primary" onclick="show('signup')">Create your workspace ↗</button></div></section>
+</main>
+<section id="login" class="view auth-wrap"><div class="auth"><div class="brand"><div class="brandmark">D</div><div>DEVORA<small>GUARD</small></div></div><h2>Welcome back</h2><p>Sign in to your security workspace.</p><form onsubmit="event.preventDefault();show('dashboard')"><div class="field"><label>Work email</label><input type="email" placeholder="you@company.com" required></div><div class="field"><label>Password</label><input type="password" placeholder="Enter your password" required></div><div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin:14px 0"><label><input type="checkbox"> Remember me</label><a class="link">Forgot password?</a></div><button class="btn primary wide">Sign in securely →</button></form><div class="auth-foot">New to DEVORA GUARD? <a class="link" onclick="show('signup')">Create an account</a></div></div></section>
+<section id="signup" class="view auth-wrap"><div class="auth"><div class="brand"><div class="brandmark">D</div><div>DEVORA<small>GUARD</small></div></div><h2>Create your workspace</h2><p>Start with a secure DEVORA GUARD account.</p><form onsubmit="event.preventDefault();show('dashboard')"><div class="field"><label>Full name</label><input placeholder="Your name" required></div><div class="field"><label>Work email</label><input type="email" placeholder="you@company.com" required></div><div class="field"><label>Create password</label><input type="password" placeholder="At least 8 characters" minlength="8" required></div><button class="btn primary wide">Create account →</button></form><div class="auth-foot">Already have an account? <a class="link" onclick="show('login')">Sign in</a></div></div></section>
+<section id="dashboard" class="view">
+ <div class="app"><aside class="side"><div class="side-label">WORKSPACE</div><button class="sel">▦　Overview</button><button>◈　Threat monitoring</button><button>⌘　Security modules</button><button>⌁　Assets & networks</button><div class="side-label">INSIGHTS</div><button>▤　Analytics & reports</button><button>⌁　API management</button><div class="side-label">MANAGE</div><button>♙　Team & users</button><button>⚙　Settings</button><button onclick="show('home')">↗　Visit website</button></aside>
+ <div class="main"><div class="dash-head"><div><div class="eyebrow"><i class="dot"></i> LIVE SECURITY POSTURE</div><h2>Security overview</h2><p>Here’s what’s happening across your environment.</p></div><button class="btn" onclick="toggleTheme()">◐　Theme</button></div>
+ <div class="stats"><div class="stat"><label>Security score</label><strong>96/100</strong><span class="up">↑ 4.8% this month</span></div><div class="stat"><label>Threats blocked</label><strong>2,481</strong><span class="up">↑ 12.4% this week</span></div><div class="stat"><label>Active assets</label><strong>128</strong><span class="up">● All systems online</span></div><div class="stat"><label>Open incidents</label><strong>03</strong><span style="color:var(--red);font-size:11px">Needs review</span></div></div>
+ <div class="dash-grid"><div class="panel"><h3>Threat activity</h3><div class="panel-sub">Events detected across your environment · Last 7 days</div><svg class="linechart" viewBox="0 0 600 190" preserveAspectRatio="none"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#398ef5" stop-opacity=".32"/><stop offset="1" stop-color="#398ef5" stop-opacity="0"/></linearGradient></defs><path d="M0 145 C40 135 45 80 90 102 S150 142 190 80 S250 105 290 55 S350 100 390 72 S450 35 490 70 S550 40 600 22 L600 190 L0 190Z" fill="url(#fill)"/><path d="M0 145 C40 135 45 80 90 102 S150 142 190 80 S250 105 290 55 S350 100 390 72 S450 35 490 70 S550 40 600 22" fill="none" stroke="#4d9dff" stroke-width="3" stroke-linecap="round"/></svg><div style="display:flex;justify-content:space-between;color:var(--muted);font-size:10px"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></div>
+ <div class="panel"><h3>Security modules</h3><div class="panel-sub">Protection services status</div><div class="module-grid"><div class="module"><span class="status">● Active</span><b>Network defence</b><small>Traffic & perimeter</small></div><div class="module"><span class="status">● Active</span><b>Access control</b><small>Identity protection</small></div><div class="module"><span class="status">● Active</span><b>Threat detection</b><small>Monitoring engine</small></div><div class="module"><span class="status" style="color:#f4bd4f">● Review</span><b>API security</b><small>Policy configuration</small></div></div></div></div>
+ <div class="panel events"><h3>Recent security events</h3><div class="event"><i class="severity"></i><div style="flex:1"><b>Multiple failed sign-in attempts</b><small>Identity protection · 2 minutes ago</small></div><span style="color:var(--red)">High</span></div><div class="event"><i class="severity yellow"></i><div style="flex:1"><b>Unusual outbound traffic pattern</b><small>Network monitoring · 18 minutes ago</small></div><span style="color:#d6a847">Medium</span></div><div class="event"><i class="severity green"></i><div style="flex:1"><b>Policy update applied successfully</b><small>Access control · 42 minutes ago</small></div><span style="color:var(--green)">Info</span></div></div>
+ </div></div>
+</section>
+<footer class="footer"><span>© 2026 DEVORA GUARD. All rights reserved.</span><span>Security, in control.　·　Privacy　·　Status</span></footer>
+</div>
+  <script src="js/script.js"></script>
+</body></html>
